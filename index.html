@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pariland — التسجيل عبر الرمز الترويجي TNSX</title>
+  <meta name="description" content="صفحة تسجيل عربية مخصّصة لمستخدمي Pariland عبر الرمز الترويجي TNSX. خطوات بسيطة، تجربة سلسة، ودعم عبر تيليجرام.">
+  <meta name="robots" content="index,follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pariland — التسجيل عبر الرمز الترويجي TNSX">
+  <meta property="og:description" content="ادخل إلى Pariland عبر الرمز الترويجي TNSX واستفد من تجربة سلسة وخيارات واسعة.">
+  <meta property="og:locale" content="ar_AR">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- خط -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- أيقونة بسيطة -->
+  <link rel="icon" href="data:image/svg+xml,
+  <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>
+    <rect width='64' height='64' rx='14' fill='%23090f1a'/>
+    <text x='50%' y='56%' text-anchor='middle' font-size='26' fill='%2342FF9D' font-family='sans-serif'>P</text>
+  </svg>'">
+
+  <style>
+    :root {
+      --bg: #050812;
+      --bg2: #090f1f;
+      --card: #0f1729;
+      --card-soft: #121b30;
+      --text: #e9f2ff;
+      --muted: #9fb3d7;
+      --green: #16a34a;        /* أخضر أساسي */
+      --green-deep: #0b7a37;   /* أخضر غامق */
+      --neon: #42ff9d;         /* نيون */
+      --accent: #22c55e;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: radial-gradient(circle at top, #101735 0, var(--bg2) 40%, #020617 100%);
+      color: var(--text);
+      font-family: "Tajawal", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Kufi Arabic", sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: min(1100px, 94%);
+      margin-inline: auto;
+    }
+
+    /* شريط علوي */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(5, 8, 18, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 0;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+    }
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background:
+        radial-gradient(circle at top, rgba(66,255,157,0.7), transparent 65%),
+        linear-gradient(135deg, #052e16, #022c22);
+      color: var(--neon);
+      font-size: 13px;
+      border: 1px solid rgba(34,197,94,0.7);
+      box-shadow:
+        0 0 12px rgba(66,255,157,0.25),
+        0 0 40px rgba(22,163,74,0.33);
+    }
+    .brand-name {
+      font-weight: 800;
+      font-size: 18px;
+    }
+    .brand-sub {
+      opacity: 0.65;
+      font-size: 13px;
+      margin-inline-start: 6px;
+    }
+
+    /* زر رئيسي */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      font-weight: 800;
+      font-size: 14px;
+      background:
+        radial-gradient(circle at top, rgba(66,255,157,0.6), transparent 55%),
+        linear-gradient(135deg, #064e3b, #022c22);
+      color: #ecfdf5;
+      box-shadow:
+        0 0 15px rgba(34,197,94,0.4),
+        0 18px 40px rgba(15,118,110,0.45);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+      text-align: center;
+      white-space: nowrap;
+    }
+    .btn span.small {
+      font-size: 11px;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+    .btn:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+      box-shadow:
+        0 0 18px rgba(74,222,128,0.65),
+        0 22px 45px rgba(6,95,70,0.7);
+    }
+    .btn-outline {
+      border-radius: 999px;
+      padding: 11px 18px;
+      border: 1px solid rgba(148,163,184,0.6);
+      background: linear-gradient(135deg, rgba(15,23,42,0.85), rgba(15,23,42,0.4));
+      color: var(--muted);
+      font-size: 13px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      transition: border-color 0.18s ease, color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+    }
+    .btn-outline:hover {
+      border-color: rgba(94,234,212,0.9);
+      color: #e2f3ff;
+      background: radial-gradient(circle at top, rgba(56,189,248,0.2), transparent 65%);
+      transform: translateY(-1px);
+    }
+
+    /* قسم البطل */
+    .hero {
+      padding: 32px 0 12px;
+    }
+    .hero-layout {
+      display: grid;
+      grid-template-columns: minmax(0,1.3fr) minmax(0,0.9fr);
+      gap: 20px;
+      align-items: stretch;
+    }
+    @media (max-width: 880px) {
+      .hero-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    .tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(148,163,184,0.45);
+      background: linear-gradient(135deg, rgba(15,23,42,0.9), rgba(15,23,42,0.6));
+      color: #cbd5f5;
+      font-size: 12px;
+    }
+    .tag-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: radial-gradient(circle, #22c55e 0, #16a34a 40%, transparent 70%);
+      box-shadow: 0 0 10px rgba(34,197,94,0.8);
+    }
+    h1 {
+      margin: 12px 0 8px;
+      font-size: clamp(26px, 4.3vw, 40px);
+      line-height: 1.2;
+    }
+    h1 .highlight {
+      background: linear-gradient(135deg, #22c55e, #42ff9d);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-sub {
+      color: var(--muted);
+      font-size: 14px;
+      margin-top: 6px;
+      max-width: 520px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      align-items: center;
+    }
+    .hero-note {
+      margin-top: 10px;
+      font-size: 12px;
+      color: #cbd5f5;
+      opacity: 0.9;
+    }
+    .hero-note b {
+      color: var(--neon);
+      font-weight: 700;
+    }
+
+    .card {
+      background: radial-gradient(circle at top left, rgba(45,212,191,0.18), transparent 55%),
+                  linear-gradient(145deg, #020617, #020617 22%, #020617 45%, #020617 70%, #020617 100%);
+      background-color: var(--card);
+      border-radius: 20px;
+      border: 1px solid rgba(148,163,184,0.25);
+      padding: 14px 14px 14px 14px;
+      box-shadow:
+        0 18px 60px rgba(15,23,42,0.75);
+    }
+    .card-inner {
+      background: radial-gradient(circle at center, rgba(15,118,110,0.25), transparent 65%);
+      border-radius: 16px;
+      padding: 14px;
+      border: 1px solid rgba(31,41,55,0.8);
+    }
+
+    .mini-title {
+      font-size: 13px;
+      color: #e5edff;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .mini-text {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .benefits {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0,1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    @media (max-width: 880px) {
+      .benefits {
+        grid-template-columns: 1fr;
+      }
+    }
+    .benefit {
+      background: rgba(15,23,42,0.85);
+      border-radius: 14px;
+      padding: 10px;
+      border: 1px solid rgba(51,65,85,0.85);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .benefit b {
+      display: block;
+      font-size: 13px;
+      color: #e5edff;
+      margin-bottom: 4px;
+    }
+
+    /* قسم الخطوات */
+    .section {
+      padding: 20px 0;
+    }
+    .section-title {
+      font-size: 18px;
+      margin-bottom: 6px;
+    }
+    .section-sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 10px;
+    }
+    @media (max-width: 880px) {
+      .steps { grid-template-columns: 1fr; }
+    }
+    .step-card {
+      background: var(--card-soft);
+      border-radius: 16px;
+      padding: 12px;
+      border: 1px solid rgba(55,65,81,0.9);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .step-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: radial-gradient(circle at top, #42ff9d, #16a34a);
+      color: #022c22;
+      display: grid;
+      place-items: center;
+      font-size: 13px;
+      font-weight: 800;
+      box-shadow: 0 0 14px rgba(34,197,94,0.9);
+    }
+    .step-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #e5edff;
+    }
+
+    /* قسم Pariland */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: minmax(0,1.2fr) minmax(0,0.8fr);
+      gap: 14px;
+    }
+    @media (max-width: 880px) {
+      .feature-grid { grid-template-columns: 1fr; }
+    }
+    .feature-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(74,222,128,0.75);
+      font-size: 11px;
+      color: #bbf7d0;
+      background: radial-gradient(circle at top, rgba(74,222,128,0.4), transparent 65%);
+      margin-bottom: 6px;
+    }
+    .feature-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+    }
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .feature-item b {
+      color: #e5edff;
+      font-weight: 700;
+    }
+    .feature-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: var(--neon);
+    }
+    .feature-img {
+      border-radius: 16px;
+      border: 1px solid rgba(55,65,81,0.9);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* قسم الدعم */
+    .support-card {
+      background: var(--card-soft);
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid rgba(55,65,81,0.9);
+      text-align: center;
+      margin-top: 20px;
+    }
+    .support-card h3 {
+      font-size: 16px;
+      margin: 0 0 8px;
+      color: #e5edff;
+    }
+    .support-card p {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+    .support-card .btn {
+      padding: 10px 18px;
+      font-size: 13px;
+    }
+
+    /* التذييل */
+    .footer {
+      padding: 20px 0;
+      border-top: 1px solid rgba(148, 163, 184, 0.15);
+      margin-top: 40px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .footer a {
+      color: #94a3b8;
+      transition: color 0.18s ease;
+    }
+    .footer a:hover {
+      color: #e2f3ff;
+    }
+
+    /* الأيقونات */
+    .icon {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      stroke-width: 2;
+      stroke: currentColor;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .icon-check {
+      color: var(--neon);
+    }
+    .icon-arrow-left {
+      transform: rotate(180deg);
+    }
+    .icon-telegram {
+      color: #0088cc;
+      fill: #0088cc;
+      stroke: none;
+    }
+    .icon-copy {
+      color: #94a3b8;
+    }
+    .icon-copy:hover {
+      color: #e2f3ff;
+    }
+    .icon-sparkles {
+      color: #fde047;
+      fill: #fde047;
+      stroke: none;
+    }
+    .icon-globe {
+      color: #38bdf8;
+    }
+    .icon-lock {
+      color: #f472b6;
+    }
+    .icon-zap {
+      color: #f97316;
+    }
+    .icon-server {
+      color: #60a5fa;
+    }
+    .icon-shield {
+      color: #10b981;
+    }
+    .icon-star {
+      color: #facc15;
+    }
+    .icon-clock {
+      color: #a78bfa;
+    }
+    .icon-users {
+      color: #f43f5e;
+    }
+    .icon-settings {
+      color: #94a3b8;
+    }
+    .icon-info {
+      color: #f97316;
+    }
+
+    /* التنسيقات الخاصة بالرمز الترويجي */
+    .promo-code-box {
+      background: var(--card-soft);
+      border-radius: 14px;
+      padding: 12px;
+      border: 1px solid rgba(66,255,157,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 16px;
+      box-shadow: 0 0 15px rgba(66,255,157,0.15);
+    }
+    .promo-code-text {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--neon);
+      letter-spacing: 0.1em;
+      direction: ltr;
+      user-select: all;
+    }
+    .promo-code-label {
+      font-size: 12px;
+      color: var(--muted);
+      margin-inline-end: 10px;
+    }
+    .copy-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: #94a3b8;
+      transition: color 0.18s ease;
+    }
+    .copy-btn:hover {
+      color: #e2f3ff;
+    }
+    .copy-btn:active {
+      transform: scale(0.98);
+    }
+    .copy-btn-text {
+      display: none;
+    }
+    .copy-btn-icon {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* الرسوم المتحركة */
+    @keyframes pulse-neon {
+      0% { box-shadow: 0 0 0 0 rgba(66, 255, 157, 0.4); }
+      70% { box-shadow: 0 0 0 10px rgba(66, 255, 157, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(66, 255, 157, 0); }
+    }
+    .brand-pill {
+      animation: pulse-neon 2s infinite;
+    }
+
+    /* تنبيه */
+    .alert {
+      background: rgba(249, 115, 22, 0.15);
+      border: 1px solid rgba(249, 115, 22, 0.5);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 20px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .alert-icon {
+      flex-shrink: 0;
+      width: 20px;
+      height: 20px;
+      color: #f97316;
+    }
+    .alert-content {
+      font-size: 13px;
+      color: #ffedd5;
+    }
+    .alert-content b {
+      color: #f97316;
+      font-weight: 700;
+    }
+    .alert-content a {
+      color: #fed7aa;
+      text-decoration: underline;
+    }
+    .alert-content a:hover {
+      color: #fff;
+    }
+
+    /* التنسيقات الخاصة بالصورة */
+    .image-mockup {
+      position: relative;
+      padding: 10px;
+      background: #000;
+      border-radius: 20px;
+      border: 1px solid rgba(148,163,184,0.3);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+      overflow: hidden;
+    }
+    .image-mockup::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #16a34a, #42ff9d, #16a34a);
+      animation: gradient-shift 4s infinite linear;
+    }
+    @keyframes gradient-shift {
+      0% { background-position: 0% 0; }
+      100% { background-position: 100% 0; }
+    }
+    .image-mockup img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+    .image-mockup-caption {
+      position: absolute;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 10px;
+      white-space: nowrap;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-pill">
+          <svg class="icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M12 12l3 -3" /><path d="M12 12l0 6" /><path d="M12 12l-3 -3" /><path d="M12 12l6 0" /><path d="M12 12l-6 0" /></svg>
+          <span>رمز ترويجي</span>
+        </div>
+        <span class="brand-name">Pariland</span>
+        <span class="brand-sub">للمستخدمين العرب</span>
+      </div>
+      <a href="https://t.me/pariland_support" target="_blank" class="btn-outline">
+        <svg class="icon icon-telegram" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4" /></svg>
+        <span>دعم فني فوري</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container hero">
+      <div class="hero-layout">
+        <div class="hero-content">
+          <div class="tagline">
+            <span class="tag-dot"></span>
+            <span>عرض حصري ومحدود للمستخدمين الجدد</span>
+          </div>
+          <h1>
+            ادخل إلى عالم <span class="highlight">Pariland</span>
+            <br>
+            بخطوات بسيطة وسريعة
+          </h1>
+          <p class="hero-sub">
+            هذه الصفحة مخصصة لتبسيط عملية التسجيل لمستخدمي الرمز الترويجي **TNSX**. اتبع الخطوات أدناه لتفعيل حسابك والبدء في استخدام الخدمة فوراً.
+          </p>
+
+          <div class="promo-code-box">
+            <div class="promo-code-label">رمز التفعيل:</div>
+            <div class="promo-code-text" id="promoCode">TNSX</div>
+            <button class="copy-btn" onclick="copyCode()">
+              <svg class="icon icon-copy copy-btn-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M8 8m0 2a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2z" /><path d="M16 8v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2" /></svg>
+              <span class="copy-btn-text" id="copyText">انسخ الرمز</span>
+            </button>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://pariland.com/register?promo=TNSX" target="_blank" class="btn">
+              <span>ابدأ التسجيل الآن</span>
+              <svg class="icon icon-arrow-left" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 12l14 0" /><path d="M5 12l6 6" /><path d="M5 12l6 -6" /></svg>
+            </a>
+            <a href="#steps" class="btn-outline">
+              <span>شاهد خطوات التسجيل</span>
+            </a>
+          </div>
+
+          <p class="hero-note">
+            <b>ملاحظة:</b> الرمز الترويجي <b>TNSX</b> يتم تطبيقه تلقائياً عند الضغط على زر "ابدأ التسجيل الآن".
+          </p>
+
+          <div class="alert">
+            <svg class="icon alert-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0h0z" fill="none"/><path d="M12 9v4" /><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.875h16.214a1.914 1.914 0 0 0 1.636 -2.875l-8.106 -13.534a1.914 1.914 0 0 0 -3.274 0z" /><path d="M12 16h.01" /></svg>
+            <div class="alert-content">
+              <b>هام:</b> إذا واجهت أي مشكلة في التسجيل أو تفعيل الرمز، يرجى التواصل معنا فوراً عبر <a href="https://t.me/pariland_support" target="_blank">تيليجرام</a>.
+            </div>
+          </div>
+
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="mini-title">لماذا Pariland؟</div>
+            <p class="mini-text">
+              Pariland هي خدمة متكاملة توفر لك تجربة إنترنت سريعة وآمنة وموثوقة. إليك بعض المزايا التي ستحصل عليها:
+            </p>
+            <div class="benefits">
+              <div class="benefit">
+                <b>سرعة فائقة</b>
+                اتصال مستقر وبدون انقطاع.
+              </div>
+              <div class="benefit">
+                <b>أمان متقدم</b>
+                حماية بياناتك وخصوصيتك.
+              </div>
+              <div class="benefit">
+                <b>دعم عربي</b>
+                فريق دعم فني متاح 24/7.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container section" id="steps">
+      <h2 class="section-title">خطوات التسجيل وتفعيل الرمز الترويجي TNSX</h2>
+      <p class="section-sub">اتبع هذه الخطوات الثلاث البسيطة لتفعيل حسابك بنجاح.</p>
+
+      <div class="steps">
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">1</div>
+            <div class="step-title">الضغط على رابط التسجيل</div>
+          </div>
+          <p>
+            اضغط على زر "ابدأ التسجيل الآن" أعلاه. سيتم توجيهك إلى صفحة التسجيل الرسمية لـ Pariland مع تطبيق الرمز الترويجي <b>TNSX</b> تلقائياً.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">2</div>
+            <div class="step-title">إكمال بيانات الحساب</div>
+          </div>
+          <p>
+            قم بإدخال بريدك الإلكتروني وكلمة المرور التي ترغب بها. تأكد من أن الرمز الترويجي <b>TNSX</b> ظاهر في خانة "الرمز الترويجي" قبل المتابعة.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-head">
+            <div class="step-num">3</div>
+            <div class="step-title">تأكيد الحساب والبدء</div>
+          </div>
+          <p>
+            بعد إكمال التسجيل، قم بتأكيد بريدك الإلكتروني. سيصبح حسابك جاهزاً للاستخدام الفوري مع تفعيل العرض الخاص بالرمز <b>TNSX</b>.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="container section">
+      <h2 class="section-title">ميزات Pariland الرئيسية</h2>
+      <p class="section-sub">اكتشف لماذا يختار الآلاف Pariland لتجربة إنترنت استثنائية.</p>
+
+      <div class="feature-grid">
+        <div>
+          <div class="feature-pill">
+            <svg class="icon icon-sparkles" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M10 16.5l-5.5 5.5" /><path d="M15 4l-4 4" /><path d="M17 17l-4 4" /><path d="M16 12l-4 -4" /><path d="M10 10l-4 -4" /><path d="M19 7l-2 2" /><path d="M7 19l-2 2" /><path d="M12 12l-2 2" /></svg>
+            <span>تجربة مستخدم متفوقة</span>
+          </div>
+          <ul class="feature-list">
+            <li class="feature-item">
+              <svg class="icon feature-icon icon-globe" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /><path d="M3.6 9h16.8" /><path d="M3.6 15h16.8" /><path d="M11.5 3a17 17 0 0 0 0 18" /><path d="M12.5 3a17 17 0 0 1 0 18" /></svg>
+              <div>
+                <b>شبكة عالمية واسعة</b>
+                تغطية لأكثر من 50 دولة حول العالم، مع خوادم عالية الأداء لضمان أقل زمن استجابة.
+              </div>
+            </li>
+            <li class="feature-item">
+              <svg class="icon feature-icon icon-lock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M5 11m0 2a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2z" /><path d="M12 11v-4a3 3 0 0 1 6 0v4" /></svg>
+              <div>
+                <b>تشفير من الدرجة العسكرية</b>
+                استخدم أحدث بروتوكولات التشفير لضمان عدم وصول أي طرف ثالث لبياناتك أو نشاطك على الإنترنت.
+              </div>
+            </li>
+            <li class="feature-item">
+              <svg class="icon feature-icon icon-zap" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M13 2l-3 7h4l-3 7" /><path d="M10 19l-2 2" /><path d="M16 19l-2 2" /></svg>
+              <div>
+                <b>سرعات اتصال قياسية</b>
+                تم تصميم شبكتنا لتقديم أعلى سرعات ممكنة، مثالية للبث عالي الدقة والألعاب عبر الإنترنت.
+              </div>
+            </li>
+            <li class="feature-item">
+              <svg class="icon feature-icon icon-server" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M3 4m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" /><path d="M3 12m0 3a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3z" /><path d="M7 8l0 .01" /><path d="M7 16l0 .01" /></svg>
+              <div>
+                <b>خوادم مخصصة للمنطقة العربية</b>
+                لضمان أفضل أداء وتجربة مستخدم للمحتوى والخدمات المحلية.
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="image-mockup">
+            <img src="https://i.imgur.com/8Q0y7zL.png" alt="واجهة تطبيق Pariland">
+            <div class="image-mockup-caption">واجهة التطبيق على الهاتف المحمول</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container section">
+      <div class="support-card">
+        <h3>هل لديك أسئلة أو تحتاج إلى مساعدة؟</h3>
+        <p>
+          فريق الدعم الفني العربي لدينا جاهز لمساعدتك في أي وقت. لا تتردد في التواصل معنا.
+        </p>
+        <a href="https://t.me/pariland_support" target="_blank" class="btn">
+          <svg class="icon icon-telegram" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"/><path d="M15 10l-4 4l6 6l4 -16l-18 7l4 2l2 6l3 -4" /></svg>
+          <span>تواصل معنا عبر تيليجرام</span>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      &copy; 2025 Pariland. جميع الحقوق محفوظة. | <a href="https://pariland.com/privacy" target="_blank">سياسة الخصوصية</a>
+    </div>
+  </footer>
+
+  <script>
+    function copyCode() {
+      const codeElement = document.getElementById('promoCode');
+      const copyTextElement = document.getElementById('copyText');
+      const code = codeElement.textContent;
+
+      // استخدام واجهة برمجة تطبيقات الحافظة الحديثة
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(() => {
+          copyTextElement.textContent = 'تم النسخ!';
+          setTimeout(() => {
+            copyTextElement.textContent = 'انسخ الرمز';
+          }, 2000);
+        }).catch(err => {
+          fallbackCopyTextToClipboard(code);
+        });
+      } else {
+        // آلية احتياطية للمتصفحات القديمة
+        fallbackCopyTextToClipboard(code);
+      }
+    }
+
+    function fallbackCopyTextToClipboard(text) {
+      const textArea = document.createElement("textarea");
+      textArea.value = text;
+      // تجعل منطقة النص خارج الشاشة
+      textArea.style.position = "fixed";
+      textArea.style.left = "-999999px";
+      textArea.style.top = "-999999px";
+      document.body.appendChild(textArea);
+      textArea.focus();
+      textArea.select();
+      try {
+        const successful = document.execCommand('copy');
+        const copyTextElement = document.getElementById('copyText');
+        if (successful) {
+          copyTextElement.textContent = 'تم النسخ!';
+          setTimeout(() => {
+            copyTextElement.textContent = 'انسخ الرمز';
+          }, 2000);
+        } else {
+          alert('فشل النسخ التلقائي. يرجى نسخ الرمز يدوياً: ' + text);
+        }
+      } catch (err) {
+        alert('فشل النسخ التلقائي. يرجى نسخ الرمز يدوياً: ' + text);
+      }
+      document.body.removeChild(textArea);
+    }
+  </script>
+
+</body>
+</html>
